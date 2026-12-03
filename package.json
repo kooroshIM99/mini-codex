@@ -1,0 +1,17 @@
+{
+  "name": "mini-codex",
+  "version": "0.1.0",
+  "description": "A small coding-agent CLI inspired by Codex.",
+  "type": "module",
+  "bin": {
+    "mini-codex": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "check": "node --check ./src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "openai": "^6.45.0"
+  }
+}
